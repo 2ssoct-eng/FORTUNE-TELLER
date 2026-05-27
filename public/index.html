@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>🔮 별빛 운세 — 당신의 미래를 엿보다</title>
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="stars"></div>
+
+  <main id="app">
+    <!-- 시작 화면 -->
+    <section id="screen-intro" class="screen active">
+      <div class="moon">🌙</div>
+      <h1>별빛 운세</h1>
+      <p class="subtitle">14가지 질문으로 풀어내는<br/>당신의 한 달 운세</p>
+      <button class="btn-primary" id="btn-start">운세 보러 가기 ✨</button>
+    </section>
+
+    <!-- 질문 화면 -->
+    <section id="screen-quiz" class="screen">
+      <div class="progress">
+        <div class="progress-bar" id="progress-bar"></div>
+      </div>
+      <div class="progress-text" id="progress-text">1 / 14</div>
+      <h2 id="question-text"></h2>
+      <div class="choices" id="choices"></div>
+    </section>
+
+    <!-- 로딩 화면 -->
+    <section id="screen-loading" class="screen">
+      <div class="crystal">🔮</div>
+      <p class="loading-text">별들이 당신의 운명을 속삭이고 있어요...</p>
+    </section>
+
+    <!-- 결과 화면 -->
+    <section id="screen-result" class="screen">
+      <h2>✨ 당신의 운세 ✨</h2>
+      <div id="result-cards"></div>
+      <button class="btn-primary" id="btn-restart">다시 보기</button>
+    </section>
+
+    <!-- 에러 화면 -->
+    <section id="screen-error" class="screen">
+      <div class="moon">🌑</div>
+      <p id="error-text">별들이 흐려졌습니다.</p>
+      <button class="btn-primary" id="btn-retry">다시 시도</button>
+    </section>
+  </main>
+
+  <script type="module" src="app.js"></script>
+</body>
+</html>
